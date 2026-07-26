@@ -1,0 +1,21 @@
+Bus_ID,Operator,From_City,To_City,Bus_Name,Bus_Type,Departure_Time,Arrival_Time,Duration,Distance_KM,Fare,Boarding_Point,Dropping_Point,Seats,Available_Seats,Amenities,Running_Days,Rating
+BUS001,Parveen Travels,Chennai,Madurai,Parveen Premium,AC Sleeper,21:00,06:30,9h30m,462,950,Koyambedu,Mattuthavani,36,12,"AC,WiFi,Charging Point,Blanket",Daily,4.8
+BUS002,KPN Travels,Chennai,Madurai,KPN Volvo,Volvo Multi Axle,22:00,06:45,8h45m,462,1050,Koyambedu,Mattuthavani,40,18,"AC,Water Bottle,Charging Point",Daily,4.7
+BUS003,SRM Travels,Chennai,Coimbatore,SRM Express,AC Sleeper,21:30,06:00,8h30m,510,1100,Koyambedu,Gandhipuram,36,15,"AC,Blanket,WiFi",Daily,4.6
+BUS004,YBM Travels,Chennai,Trichy,YBM Comfort,AC Seater,22:30,05:30,7h00m,330,750,Koyambedu,Central Bus Stand,40,10,"AC,Charging Point",Daily,4.5
+BUS005,SRS Travels,Chennai,Salem,SRS Elite,AC Sleeper,22:00,05:00,7h00m,345,800,Koyambedu,New Bus Stand,36,8,"AC,WiFi,Blanket",Daily,4.6
+BUS006,Parveen Travels,Madurai,Chennai,Parveen Premium,AC Sleeper,21:15,06:45,9h30m,462,950,Mattuthavani,Koyambedu,36,14,"AC,WiFi,Charging Point",Daily,4.8
+BUS007,KPN Travels,Coimbatore,Chennai,KPN Volvo,Volvo Multi Axle,21:00,05:30,8h30m,510,1100,Gandhipuram,Koyambedu,40,16,"AC,Water Bottle",Daily,4.7
+BUS008,Orange Travels,Chennai,Bangalore,Orange Deluxe,AC Sleeper,22:00,05:30,7h30m,350,900,Koyambedu,Madiwala,36,20,"AC,WiFi,Charging Point",Daily,4.8
+BUS009,IntrCity SmartBus,Chennai,Bangalore,SmartBus Prime,AC Sleeper,23:00,06:30,7h30m,350,999,Koyambedu,Electronic City,36,11,"AC,Live Tracking,Charging Point",Daily,4.9
+BUS010,National Travels,Chennai,Pondicherry,National Express,AC Seater,08:00,11:30,3h30m,170,450,Koyambedu,Bus Stand,40,22,"AC,Charging Point",Daily,4.4
+BUS011,Parveen Travels,Trichy,Chennai,Parveen Express,AC Sleeper,22:00,05:00,7h00m,330,750,Central Bus Stand,Koyambedu,36,9,"AC,Blanket",Daily,4.6
+BUS012,Kallada Travels,Chennai,Tirunelveli,Kallada Royal,AC Sleeper,20:30,07:30,11h00m,620,1350,Koyambedu,New Bus Stand,36,13,"AC,Blanket,WiFi",Daily,4.7
+BUS013,SRM Travels,Chennai,Erode,SRM Comfort,AC Sleeper,22:15,05:45,7h30m,400,850,Koyambedu,Bus Stand,36,17,"AC,Charging Point",Daily,4.5
+BUS014,YBM Travels,Chennai,Vellore,YBM Express,AC Seater,09:00,11:30,2h30m,140,350,Koyambedu,Old Bus Stand,40,24,"AC,Charging Point",Daily,4.3
+BUS015,SRS Travels,Chennai,Tiruppur,SRS Elite,AC Sleeper,21:45,06:00,8h15m,470,980,Koyambedu,New Bus Stand,36,19,"AC,WiFi,Blanket",Daily,4.6
+BUS016,Orange Travels,Bangalore,Chennai,Orange Deluxe,AC Sleeper,22:30,06:00,7h30m,350,900,Madiwala,Koyambedu,36,12,"AC,WiFi,Charging Point",Daily,4.8
+BUS017,Parveen Travels,Salem,Chennai,Parveen Premium,AC Sleeper,22:15,05:15,7h00m,345,800,New Bus Stand,Koyambedu,36,18,"AC,Blanket",Daily,4.6
+BUS018,KPN Travels,Madurai,Coimbatore,KPN Express,AC Seater,08:30,13:30,5h00m,215,600,Mattuthavani,Gandhipuram,40,25,"AC,Charging Point",Daily,4.5
+BUS019,SRM Travels,Coimbatore,Madurai,SRM Express,AC Sleeper,21:00,02:30,5h30m,215,700,Gandhipuram,Mattuthavani,36,21,"AC,Blanket",Daily,4.5
+BUS020,IntrCity SmartBus,Chennai,Hyderabad,SmartBus Platinum,AC Sleeper,20:00,08:00,12h00m,630,1450,Koyambedu,MGBS,36,14,"AC,WiFi,Live Tracking,Charging Point",Daily,4.9
